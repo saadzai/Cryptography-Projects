@@ -1,0 +1,5 @@
+Sometimes, Windows Defender or other antivirus software sees a new .exe file appearing and disappearing quickly (which happens when you compile) and thinks it is a virus.
+
+Try temporarily disabling your antivirus to see if the error goes away. If it does, you need to add your coding folder to the antivirus "Exclusion" list.
+
+Would you like me to show you how to write a "clean" exit in your code so this doesn't happen again?
